@@ -4,4 +4,4 @@ En la carpeta Dades hi ha els dos dataset inicials (train i test) i el dataset f
 En la carpeta Code hi ha el codi d'R per netejar i analitzar les dades.
 Finalment el fitxer "gmasllorens_PRAC2.pdf" és l'entrega final de la pràctica.
 
-Aquesta pràctica ha estat realitzada integrament per Gerard Masllorens Fuentes.
+Aquesta pràctica ha estat realitzada íntegrament per Gerard Masllorens Fuentes.
